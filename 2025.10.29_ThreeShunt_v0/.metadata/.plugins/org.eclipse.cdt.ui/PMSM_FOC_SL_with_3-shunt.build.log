@@ -1,0 +1,262 @@
+18:32:02 **** Build of configuration Debug for project PMSM_FOC_SL_with_3-shunt ****
+"C:\\Users\\Chinmay.Shah\\ModusToolbox\\tools_3.6\\modus-shell\\bin\\make" CY_MAKE_IDE=eclipse CY_IDE_TOOLS_DIR=C:/Users/Chinmay.Shah/ModusToolbox/tools_3.6 CY_IDE_BT_TOOLS_DIR= -j4 build_proj 
+Tools Directory: C:/Users/Chinmay.Shah/ModusToolbox/tools_3.6
+Searching installed tools in progress...
+Searching installed tools complete
+INFO: Multiple tools versions were found in "/cygdrive/c/Users/Chinmay.Shah/ModusToolbox/tools_3.5 /cygdrive/c/Users/Chinmay.Shah/ModusToolbox/tools_3.6 C:/Users/Chinmay.Shah/ModusToolbox/tools_3.5 C:/Users/Chinmay.Shah/ModusToolbox/tools_3.6". This build is currently using "C:/Users/Chinmay.Shah/ModusToolbox/tools_3.6". Check that this is the correct version that should be used in this build. To stop seeing this message, set the CY_TOOLS_PATHS environment variable to the location of the tools directory. This can be done either as an environment variable or set in the application Makefile.
+Use of the FPU on a secure project may be susceptible to an VLLDM Instruction Security Vulnerability (CVE-2021-35465). Verify the toolchain you are using already provides a workaround or use VFP_SELECT=softfloat instead of VFP_SELECT=hardfp. For more information see https://developer.arm.com/Arm%20Security%20Center/VLLDM%20Instruction%20Security%20Vulnerability
+NOTE: Using 'C:/Users/Chinmay.Shah/ModusToolbox/tools_3.6/ninja/ninja.exe' from PATH.
+Generating mtbninja data files...
+Generating mtbninja data complete...
+Toolchain validation: PASS
+Initializing build: mtb-example-ce240243-foc-3-shunt Release APP_KIT_PSC3M5_CC2 GCC_ARM
+
+Prebuild operations complete
+# 0: Loading the application in directory 'E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt'
+# 0: Loading the ModusToolbox Technology Packs and Early Access Packs
+# 0: Loading the tools information
+[1/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/config/GeneratedSource/cycfg_clocks.o
+[2/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/config/GeneratedSource/cycfg_pins.o
+[3/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/config/GeneratedSource/cycfg_routing.o
+[4/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/config/GeneratedSource/cycfg.o
+[5/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/config/GeneratedSource/cycfg_mcdi.o
+[6/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/config/GeneratedSource/cycfg_peripherals.o
+[7/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/startup_cat1b_cm33.o
+[8/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/cybsp_dsram.o
+[9/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/cybsp_pm.o
+[10/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/cybsp_pm_callbacks.o
+[11/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/system_psc3.o
+[12/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/local/configuration/motor-ctrl-lib-config/MotorCtrlLibConfig.o
+[13/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/local/configuration/hw-Config/HardwareIface.o
+[14/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/local/configuration/hw-Config/MotorCtrlHWConfig.o
+[15/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/local/configuration/hw-Config/MCU.o
+[16/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/TOOLCHAIN_GCC_ARM/cy_syslib_ext.o
+[17/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/local/main.o
+[18/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/local/configuration/motor-ctrl-lib-config/ParamConfig.o
+[19/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/block-storage/source/mtb_block_storage_pdl.o
+[20/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/local/state_machine/StateMachine.o
+[21/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/config/GeneratedSource/cycfg_system.o
+[22/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/block-storage/source/mtb_block_storage_nvm.o
+[23/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/block-storage/source/mtb_block_storage_serial_flash.o
+[24/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/block-storage/source/mtb_block_storage_serial_memory.o
+[25/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/bsps/APP_KIT_PSC3M5_CC2/cybsp.o
+[26/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/AdapTrackLoop.o
+[27/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/BlockComm.o
+[28/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/Biquad.o
+[29/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/mcdi/mtb_mcdi.o
+[30/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/Controller.o
+[31/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/CtrlVars.o
+[32/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/CtrlFilts.o
+[33/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/CurrentCtrl.o
+[34/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/emeeprom/source/cy_em_eeprom.o
+[35/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/DeltaCtrl.o
+[36/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/FluxCtrl.o
+[37/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/FaultProtect.o
+[38/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/FcnExeHandler.o
+[39/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/FluxWeaken.o
+[40/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/Params.o
+[41/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/NotchFilt.o
+[42/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/General.o
+[43/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/HallSensor.o
+[44/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/ResonantFilt.o
+[45/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/PhaseAdvance.o
+[46/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/SpeedCtrl.o
+[47/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/SensorIface.o
+[48/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/SixPulseInj.o
+[49/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/Trq.o
+[50/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/VoltCtrl.o
+[51/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/OperationalCode/VoltMod.o
+[52/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/motor-ctrl-lib/ThirdPartyLib/probescope/probe_scope.o
+[53/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_adc_sar.o
+[54/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_clock.o
+[55/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_dma.o
+[56/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_gpio.o
+[57/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_dma_dw.o
+[58/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_i2c.o
+[59/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_lptimer.o
+[60/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_lptimer_mcwdt.o
+[61/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_lptimer_common.o
+[62/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_nvm.o
+[63/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_nvm_mxs40flashc_v1.o
+[64/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_pwm.o
+[65/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_rtc.o
+[66/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_spi.o
+[67/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_syspm.o
+[68/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_system.o
+[69/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_timer.o
+[70/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/devices/COMPONENT_CAT1B/source/cy_device.o
+[71/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_utils_impl.o
+[72/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-hal-psc3/source/mtb_hal_uart.o
+[73/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_adcmic.o
+[74/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_axidmac.o
+[75/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ble_clk.o
+[76/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto.o
+[77/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cordic.o
+[78/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_aes_v2.o
+[79/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_aes_v1.o
+[80/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_canfd.o
+[81/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_cmac_v1.o
+[82/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_cmac_v2.o
+[83/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_crc_v1.o
+[84/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_crc_v2.o
+[85/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_des_v1.o
+[86/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_des_v2.o
+[87/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_ecc_domain_params.o
+[88/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_ecc_ec25519.o
+[89/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_ecc_ecdsa.o
+[90/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_ecc_key_gen.o
+[91/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_ecc_eddsa.o
+[92/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_ecc_nist_p.o
+[93/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_hkdf_v2.o
+[94/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_hmac_v1.o
+[95/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_hmac_v2.o
+[96/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_hw.o
+[97/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_hw_v1.o
+[98/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_mem_v1.o
+[99/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_mem_v2.o
+[100/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_prng_v1.o
+[101/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_prng_v2.o
+[102/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_sha_v1.o
+[103/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_rsa.o
+[104/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_trng.o
+[105/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_sha_v2.o
+[106/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_server.o
+[107/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_crypto_core_vu.o
+[108/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_aes_ccm.o
+[109/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_cmac.o
+[110/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_aes.o
+[111/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_ecc_ec25519.o
+[112/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_ecc_key_gen.o
+[113/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_ecc_eddsa.o
+[114/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_ecdsa.o
+[115/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_hkdf.o
+[116/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_hmac.o
+[117/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_nist_p.o
+[118/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_sha256.o
+[119/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_rsa.o
+[120/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_trng.o
+[121/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_utils.o
+[122/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_cryptolite_vu.o
+[123/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_csd.o
+[124/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ctb.o
+[125/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ctdac.o
+[126/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_dmac.o
+[127/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_dma.o
+[128/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_efuse.o
+[129/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ephy.o
+[130/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ethif.o
+[131/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_efuse_v3.o
+[132/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_evtgen.o
+[133/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_flash_srom.o
+[134/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_flash_v2.o
+[135/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_flash.o
+[136/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_gpio.o
+[137/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_hppass_ac.o
+[138/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_hppass.o
+[139/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_hppass_csg.o
+[140/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_i2s.o
+[141/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_hppass_sar.o
+[142/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ipc_bt.o
+[143/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ipc_drv.o
+[144/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ipc_pipe.o
+[145/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_keyscan.o
+[146/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_lin.o
+[147/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ipc_sema.o
+[148/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_lpcomp.o
+[149/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_lvd.o
+[150/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_lvd_ht.o
+[151/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_mcwdt_b.o
+[152/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_mcwdt.o
+[153/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_mixer.o
+[154/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ms_ctl.o
+[155/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_pdm_pcm.o
+[156/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_mpc.o
+[157/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_pdm_pcm_v2.o
+[158/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_pra.o
+[159/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_ppc.o
+[160/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_profile.o
+[161/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_pra_cfg.o
+[162/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_prot.o
+[163/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_sar.o
+[164/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_sar2.o
+[165/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_scb_common.o
+[166/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_rtc.o
+[167/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_scb_ezi2c.o
+[168/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_sd_host.o
+[169/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_seglcd.o
+[170/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_scb_spi.o
+[171/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_scb_uart.o
+[172/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_scb_i2c.o
+[173/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_smartio.o
+[174/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_smif_hb_flash.o
+[175/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_smif.o
+[176/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_smif_memslot.o
+[177/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_smif_sfdp.o
+[178/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_sysanalog.o
+[179/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_sysclk.o
+[180/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_sysfault.o
+[181/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_sysint.o
+[182/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_sysint_v2.o
+[183/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_syspm.o
+[184/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_syslib.o
+[185/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_syspm_pdcm.o
+[186/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_syspm_btss.o
+[187/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_syspm_ppu.o
+[188/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_syspm_v3.o
+[189/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_systick.o
+[190/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_syspm_v4.o
+[191/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_sysclk_v2.o
+[192/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_systick_v2.o
+[193/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_syspm_v2.o
+[194/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_tcpwm_counter.o
+[195/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_tcpwm_motif.o
+[196/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_tcpwm_pwm.o
+[197/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_tcpwm_quaddec.o
+[198/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_tcpwm_shiftreg.o
+[199/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_tdm.o
+[200/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_trigmux.o
+[201/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_usbfs_dev_drv_io.o
+[202/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_usbfs_dev_drv.o
+[203/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_usbfs_dev_drv_io_dma.o
+[204/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_wdt.o
+[205/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/cy_wdt_b.o
+[206/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/source/ppu_v1.o
+[207/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/third_party/ethernet/src/edd.o
+[208/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/third_party/ethernet/src/edd_tx.o
+[209/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/drivers/third_party/ethernet/src/edd_rx.o
+[210/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/mtb-pdl-cat1/utils/TOOLCHAIN_GCC_ARM/mtb_stdlib_stubs.o
+[211/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/syspm-callbacks-psc3/source/mtb_syspm_callbacks_dma.o
+[212/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/syspm-callbacks-psc3/source/mtb_syspm_callbacks_nvm.o
+[213/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/syspm-callbacks-psc3/source/mtb_syspm_callbacks_scb_uart.o
+[214/215] Building object file E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/Release/libraries_shared/syspm-callbacks-psc3/source/mtb_syspm_callbacks_tcpwm.o
+[215/215] Linking, creating elf file build/APP_KIT_PSC3M5_CC2/Release/mtb-example-ce240243-foc-3-shunt.elf
+C:/Users/Chinmay.Shah/Infineon/Tools/mtb-gcc-arm-eabi/11.3.1/gcc/bin/arm-none-eabi-objcopy -O ihex E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/APP_KIT_PSC3M5_CC2/Release/mtb-example-ce240243-foc-3-shunt.elf E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/APP_KIT_PSC3M5_CC2/Release/mtb-example-ce240243-foc-3-shunt.hex
+C:/Users/Chinmay.Shah/Infineon/Tools/mtb-gcc-arm-eabi/11.3.1/gcc/bin/arm-none-eabi-objcopy -O binary E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/APP_KIT_PSC3M5_CC2/Release/mtb-example-ce240243-foc-3-shunt.elf E:/HVAC/firmware/MotorControl/spam/2025.10.29_ThreeShunt_v0/PMSM_FOC_SL_with_3-shunt/build/APP_KIT_PSC3M5_CC2/Release/mtb-example-ce240243-foc-3-shunt.bin;
+==============================================================================
+= Build complete =
+==============================================================================
+
+Calculating memory consumption: PSC3M5FDS2AFQ1 GCC_ARM
+
+
+   ---------------------------------------------------- 
+  | Section Name         |  Address      |  Size       | 
+   ---------------------------------------------------- 
+  | .text                |  0x12000000   |  51428      | 
+  | .ARM.exidx           |  0x1200c8e4   |  8          | 
+  | .copy.table          |  0x1200c8ec   |  24         | 
+  | .zero.table          |  0x1200c904   |  8          | 
+  | .ramVectors          |  0x34000000   |  624        | 
+  | .data                |  0x34000270   |  1048       | 
+  | .noinit              |  0x34000688   |  120        | 
+  | .bss                 |  0x34000700   |  22088      | 
+  | .heap                |  0x34005d48   |  37560      | 
+  | .cy_sharedmem        |  0x3400f800   |  8          | 
+   ---------------------------------------------------- 
+
+  Total Internal Flash (Available)          262144     
+  Total Internal Flash (Utilized)           52516      
+
+
+18:32:19 Build Finished. 0 errors, 0 warnings. (took 16s.828ms)
+

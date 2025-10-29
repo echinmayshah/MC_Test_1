@@ -1,0 +1,7 @@
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/arch=x86_64
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/name=Local
+LaunchTargetManager/org.eclipse.launchbar.core.launchTargetType.local,Local/os=win32
+configDescList=org.eclipse.launchbar.core.descriptorType.default\:PMSM_FOC_SL_with_3-shunt Attach (JLink),org.eclipse.launchbar.core.descriptorType.default\:PMSM_FOC_SL_with_3-shunt Debug (JLink),org.eclipse.launchbar.core.descriptorType.default\:PMSM_FOC_SL_with_3-shunt Erase Device,org.eclipse.launchbar.core.descriptorType.default\:PMSM_FOC_SL_with_3-shunt Program
+eclipse.preferences.version=1
+org.eclipse.launchbar.core.descriptorType.default\:PMSM_FOC_SL_with_3-shunt\ Attach\ (JLink)/activeLaunchMode=run
+org.eclipse.launchbar.core.descriptorType.default\:PMSM_FOC_SL_with_3-shunt\ Attach\ (JLink)/activeLaunchTarget=org.eclipse.launchbar.core.launchTargetType.local\:Local
